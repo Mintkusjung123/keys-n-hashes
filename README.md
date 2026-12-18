@@ -1,4 +1,4 @@
-## Verification of Electron cash official executables on Windows
+chuthamat Rompho## Verification of Electron cash official executables on Windows
 
 ### 1. Get all the files needed for verification
 
